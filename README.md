@@ -31,6 +31,7 @@ Download here: [plugin.video.channelcat-1.1.2.zip](https://github.com/dobbelina/
 - **Playlists → Add M3U playlist (web address / file)**, or **Add free radio stations by country or genre or search individual station**
 - **TV** and **Radio**: channels by category; **Search** across all playlists
 - To reload a playlist that changed online: **Playlists → your playlist → Refresh**
+- To export a playlist: **Playlists → your playlist → Save playlist as M3U**
 - Only the channels of one playlist: **Playlists → your playlist → TV channels / Radio stations of this playlist**
 - In 9 languages (Kodi's language): English, Italian, French, German, Spanish, Portuguese, Polish, Chinese, Japanese
 - When no link answers because the internet is slow or missing, a message says so
