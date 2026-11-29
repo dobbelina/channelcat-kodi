@@ -286,5 +286,5 @@ msgid "Added %s"
 msgstr "Dodano %s"
 
 msgctxt "#30123"
-msgid "Use InputStream Adaptive for HLS streams"
-msgstr "Użyj InputStream Adaptive dla strumieni HLS"
+msgid "Use InputStream Adaptive for HLS and DASH streams"
+msgstr "Użyj InputStream Adaptive dla strumieni HLS i DASH"
