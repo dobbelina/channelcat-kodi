@@ -58,15 +58,23 @@ def _link_label(index, url):
 
 
 def _use_inputstream(item, url, stream_type):
-    """Plays HLS TV streams through InputStream Adaptive when it is installed.
+    """Plays HLS and MPEG-DASH TV streams through InputStream Adaptive when it is installed.
 
-    Kodi's own HLS handling is basic; ISA keeps refreshing the live playlist, which helps streams
-    (Pluto TV and similar) that otherwise stop after a while. Returns the url to hand to Kodi
-    (stream headers are moved from the "url|Header=value" form to ISA's header properties).
-    Anything that is not HLS, radio, or ISA missing/disabled is left untouched (normal playback).
+    Kodi's own HLS handling is basic (ISA keeps refreshing the live playlist, which helps streams
+    such as Pluto TV that otherwise stop after a while) and Kodi cannot play DASH at all.
+    Returns the url to hand to Kodi (stream headers are moved from the "url|Header=value" form to
+    ISA's header properties). Anything else (radio, other formats, ISA missing/disabled, DRM-free
+    only: license keys are not supported) is left untouched for normal playback.
     """
     base, _sep, headers = url.partition("|")
-    if stream_type != m3u.TV or ".m3u8" not in base.lower():
+    if stream_type != m3u.TV:
+        return url
+    lower = base.lower()
+    if ".m3u8" in lower:
+        manifest, mime = "hls", "application/vnd.apple.mpegurl"
+    elif ".mpd" in lower:
+        manifest, mime = "mpd", "application/dash+xml"
+    else:
         return url
     try:
         enabled = ADDON.getSettingBool("use_inputstream")
@@ -75,11 +83,11 @@ def _use_inputstream(item, url, stream_type):
     if not enabled or not xbmc.getCondVisibility("System.AddonIsEnabled(inputstream.adaptive)"):
         return url
     item.setProperty("inputstream", "inputstream.adaptive")
-    item.setProperty("inputstream.adaptive.manifest_type", "hls")  # ignored where auto-detected
+    item.setProperty("inputstream.adaptive.manifest_type", manifest)  # ignored where auto-detected
     if headers:
         item.setProperty("inputstream.adaptive.manifest_headers", headers)
         item.setProperty("inputstream.adaptive.stream_headers", headers)
-    item.setMimeType("application/vnd.apple.mpegurl")
+    item.setMimeType(mime)
     item.setContentLookup(False)
     return base
 
