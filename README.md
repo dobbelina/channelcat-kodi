@@ -26,7 +26,7 @@ Download here: [plugin.video.channelcat-1.1.2.zip](https://github.com/dobbelina/
 
 ![GitHub release (latest by date)](https://img.shields.io/github/downloads/dobbelina/channelcat-kodi/latest/total)
 
-## Use
+## ⚙️Use
 
 - **Playlists → Add M3U playlist (web address / file)**, or **Add free radio stations by country or genre or search individual station**
 - **TV** and **Radio**: channels by category; **Search** across all playlists
