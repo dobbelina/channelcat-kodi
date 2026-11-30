@@ -8,7 +8,8 @@ ChannelCat is a fork of [TVS Player](https://github.com/gnardelli/tvsplayer-kodi
 Play **your own M3U / M3U8 playlists** (from a web address or a file) and **thousands of free
 radio stations** from the open [Radio Browser](https://www.radio-browser.info) directory, by country
 and genre. Channels are sorted by category with logos and search, dead links are skipped
-automatically, and favourites can be reordered.
+automatically, and favourites can be reordered.  
+[Forum thread](https://forum.kodi.tv/showthread.php?tid=389998)  
 
 ✨**Improvements made from the original:**
 - Add free radio stations by genre
