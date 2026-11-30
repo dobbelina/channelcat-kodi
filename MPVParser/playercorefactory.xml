@@ -1,0 +1,10 @@
+<playercorefactory>
+ <players>
+ <player name="MPV" type="ExternalPlayer" audio="false" video="true">
+ <filename>C:\Program Files\MPV Player\MPVParser.exe</filename>
+<args>"{1}" --profile=Pluto</args>
+ <hidexbmc>true</hidexbmc>
+ <hideconsole>false</hideconsole>
+ </player>
+ </players>
+ </playercorefactory> 
