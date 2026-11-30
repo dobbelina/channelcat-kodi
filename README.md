@@ -15,7 +15,7 @@ automatically, and favourites can be reordered.
 - Add free radio stations by genre
 - Search Internet Radio Station
 - Export playlist as a M3U file
-- Added inputstream adaptive support for video links
+- Added support for InputStream Adaptive for HLS and DASH streams
 
 **#EXTVLCOPT:http-user-agent** & **#EXTVLCOPT:http-referrer** understood both 
 by player and export feature.
